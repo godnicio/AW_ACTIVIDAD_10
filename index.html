@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Convertidor de Divisas</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="menu">
+    <a href="index.html">Convertidor de Divisas</a>
+    <a href="calculadoraIMC.html">Calculadora de IMC</a>
+  </nav>
+
+  <h1>Convertidor de Divisas</h1>
+
+  <form id="forma">
+    <label for="cantidad">Cantidad en pesos mexicanos (MXN):</label>
+    <input type="number" id="cantidad" placeholder="Ejemplo: 1000" required>
+
+    <label for="moneda">Convertir a:</label>
+    <select id="moneda">
+      <option value="usd">Dólar 🇺🇸</option>
+      <option value="eur">Euro 🇪🇺</option>
+      <option value="gbp">Libra 🇬🇧</option>
+      <option value="jpy">Yen 🇯🇵</option>
+    </select>
+
+    <input type="submit" value="Convertir">
+  </form>
+
+  <h2>Resultado:</h2>
+  <p id="resumen"></p>
+
+  <script src="js/miScript.js"></script>
+</body>
+</html>
